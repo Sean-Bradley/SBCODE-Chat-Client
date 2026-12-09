@@ -4,7 +4,18 @@
 
 - **Install the Windows Desktop App:** [GitHub Releases](https://github.com/Sean-Bradley/SBCODE-Chat-Client/releases)
 - **Hosted website:** [chat.sbcode.net](https://chat.sbcode.net)
-- **Run locally from source:** clone the repository, serve the folder with a local static HTTP server, e.g., `npx serve`, and open `http://localhost:3000 `.
+- **Run locally from source:** clone the repository, serve the folder with a local static HTTP server, e.g., `npx serve`, and open `http://localhost:3000 `, or run it in Docker.
+
+## Run in Docker
+
+Build and run the static web client from the project folder:
+
+```bash
+docker build -t sbcode-chat-client .
+docker run --rm -p 8080:8080 sbcode-chat-client
+```
+
+Then open `http://localhost:8080`. In Kubernetes, deploy this image behind a Service and an Ingress or Gateway; TLS can be terminated there. Chat requests still go directly from each user's browser to the configured AI endpoint, which must allow the deployed site's origin via CORS.
 
 ## Install the Windows Desktop App
 
@@ -44,7 +55,7 @@ The website can continue to be uploaded and served independently; building the d
 
 ## Configure Settings
 
-1. Register at [Runpod](https://get.runpod.io/q0btky2wuu29) _(New users earn a small bonus credit ($5 typical, up to $500 possible) after depositing $10.)_
+1. Register at [Runpod](https://get.runpod.io/sbcode) _(New users earn a small bonus credit ($5 typical, up to $500 possible) after depositing $10.)_
 
 2. Go to **Serverless** tab and choose **vLLM** by **runpod-workers**.
 
@@ -78,7 +89,7 @@ The website can continue to be uploaded and served independently; building the d
 
    For other OpenAI-compatible servers, enter a base URL ending in `/v1` (for example, LM Studio commonly uses `http://localhost:1234/v1`). The API key can be left blank unless the server requires one. Browser CORS and HTTPS-to-HTTP mixed-content restrictions still apply; this client cannot bypass them.
 
-7. Go to the **Overview** tab in [Runpod](https://get.runpod.io/q0btky2wuu29) for your serverless endpoint, and generate a new API key.
+7. Go to the **Overview** tab in [Runpod](https://get.runpod.io/sbcode) for your serverless endpoint, and generate a new API key.
 
    E.g.,
 

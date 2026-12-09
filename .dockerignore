@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!nginx.conf
+!index.html
+!favicon.ico
+!libs
+!libs/**
+!models
+!models/**
