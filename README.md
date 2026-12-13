@@ -50,7 +50,7 @@ The website can continue to be uploaded and served independently; building the d
 
 ## Video Tutorial
 
-[![Build Your Own AI Assistant with RunPod & vLLM](docs/IMMsjdNCo6VAw.png)](https://youtu.be/XOpLCi5MgLc)
+[![Build Your Own AI Assistant with RunPod & vLLM](docs/IMdBHbs5q-ep0.png)](https://youtu.be/XOpLCi5MgLc)
 [https://youtu.be/NtcheEus-Fc](https://youtu.be/XOpLCi5MgLc)
 
 ## Configure Settings
