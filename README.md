@@ -4,7 +4,7 @@
 
 - **Install the Windows Desktop App:** [GitHub Releases](https://github.com/Sean-Bradley/SBCODE-Chat-Client/releases)
 - **Hosted website:** [chat.sbcode.net](https://chat.sbcode.net)
-- **Run locally from source:** clone the repository, serve the folder with a local static HTTP server, e.g., `npx serve`, and open `http://localhost:3000 `, or run it in Docker.
+- **Run locally from source:** clone the repository, serve the folder with a local static HTTP server, e.g., `npx serve`, and open `http://localhost:3000`, or run it in Docker.
 
 ## Run in Docker
 
@@ -50,8 +50,8 @@ The website can continue to be uploaded and served independently; building the d
 
 ## Video Tutorial
 
-[![Build Your Own AI Assistant with RunPod & vLLM](docs/ai-chat-thumb2.jpg)](https://youtu.be/NtcheEus-Fc)
-[https://youtu.be/NtcheEus-Fc](https://youtu.be/NtcheEus-Fc)
+[![Build Your Own AI Assistant with RunPod & vLLM](docs/{E0DD340B-7288-4118-B114-BE3E2FBC42B3}.png)](https://youtu.be/XOpLCi5MgLc)
+[https://youtu.be/NtcheEus-Fc](https://youtu.be/XOpLCi5MgLc)
 
 ## Configure Settings
 
@@ -67,8 +67,7 @@ The website can continue to be uploaded and served independently; building the d
    - Qwen/Qwen2.5-3B-Instruct
    - Qwen/Qwen2.5-7B-Instruct
    - Qwen/Qwen2.5-Coder-32B-Instruct
-   - Qwen/Qwen3.8-27B
-   - OBLITERATUS/Qwen3.8-27B-OBLITERATED
+   - mistralai/Mistral-7B-Instruct-v0.1
 
 5. Use **Endpoint** deployment type, accept the default **GPU Configuration** and press **Create Endpoint** (Usage is billed per millisecond, but only when workers are in `running` state)
 

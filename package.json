@@ -1,6 +1,6 @@
 {
   "name": "sbcode-chat-client",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "private": true,
   "description": "SBCODE Chat Client desktop application",
   "main": "electron/main.js",
