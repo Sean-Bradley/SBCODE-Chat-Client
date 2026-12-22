@@ -4115,10 +4115,12 @@ STORAGE KEYS
                 console.error('Chat error:', error)
 
                 const errorMessage = 'Error: ' + error.message
-                assistantText = errorMessage
+                assistantText = assistantText
+                    ? assistantText + '\n\n' + errorMessage
+                    : errorMessage
 
                 removeThinkingIndicator(assistantContent)
-                renderAssistantMarkdown(assistantContent, errorMessage)
+                renderAssistantMarkdown(assistantContent, assistantText)
                 const timingMetadata = {
                     elapsedMs: performance.now() - processingStartTime,
                     ...(usage || {})
@@ -4130,7 +4132,7 @@ STORAGE KEYS
 
                 conversation.messages.push({
                     role: 'assistant',
-                    content: errorMessage,
+                    content: assistantText,
                     ...(model ? { model: model } : {}),
                     ...timingMetadata
                 })
